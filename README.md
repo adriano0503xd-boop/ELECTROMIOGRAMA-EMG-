@@ -104,5 +104,3 @@ Ing. Roosebelt Yonatan Carmen Aguirre, Msc.
 ---
 
 Universidad Nacional de Piura — 2026
-
-Proyecto desarrollado con fines académicos. Los valores analógicos son nominales de diseño y el prototipo no constituye un dispositivo médico validado.
