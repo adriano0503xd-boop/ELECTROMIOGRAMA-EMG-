@@ -1,0 +1,5 @@
+*.[pP][dD][fF]
+*.kicad_prl
+*.lck
+/firmware/Debug/
+/firmware/Release/

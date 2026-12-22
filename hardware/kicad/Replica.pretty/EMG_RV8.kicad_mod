@@ -1,0 +1,100 @@
+(footprint "EMG_RV8"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "RV8"
+		(at -1.54545 -8.27273 0)
+		(layer "F.SilkS")
+		(uuid "e36f7245-534a-4e18-ab43-c6bd7681edc9")
+		(effects
+			(font
+				(size 0.82 0.82)
+				(thickness 0.14)
+			)
+		)
+	)
+	(property "Value" "Sin_confirmar"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "329a1020-4b8b-4be1-8a4e-1a25974cae05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e2678c0-7575-4133-a639-ac56a4dd053d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7734908b-f178-48bd-adaa-ce0b28fb855a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.54545 -7.36364)
+		(end 2.54545 2.27273)
+		(stroke
+			(width 0.17)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "15a96ce4-c80f-4af9-9ec3-2207171bf70a")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d0ecb176-1c84-4dfa-9cf8-ad1a8b47fdf9")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -2.54545)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "faefec03-2dbf-4c49-904b-217c5869cfc3")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -5.09091)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "30f86ba8-2b3a-4a8c-80af-bf71630c1870")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3296W_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

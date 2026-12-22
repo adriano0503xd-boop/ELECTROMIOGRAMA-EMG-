@@ -1,0 +1,92 @@
+(footprint "EMG_R7"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R7"
+		(at 2.90909 -2.81818 0)
+		(layer "F.SilkS")
+		(uuid "8ee1a2e4-36c6-49aa-bc43-40e915bb0d8c")
+		(effects
+			(font
+				(size 0.82 0.82)
+				(thickness 0.14)
+			)
+		)
+	)
+	(property "Value" "Sin_confirmar"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7a37e77-5860-4e84-bd12-cd393fd10f96")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a28613f5-4ee3-4b6c-89c4-2a1205253187")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb50e9f9-a974-4b80-b3d4-ef270efed8d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 1.90909 -1.90909)
+		(end 13.36364 1.90909)
+		(stroke
+			(width 0.17)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "152c4b7e-ff6d-41f1-bc97-b87a65aafa86")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "66679b07-4e7c-4616-bdb7-499b49920efa")
+	)
+	(pad "2" thru_hole circle
+		(at 15.27273 0)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f16e9289-acad-46d7-8419-9bab29dddf4d")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

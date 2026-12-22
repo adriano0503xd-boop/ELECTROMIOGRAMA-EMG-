@@ -1,0 +1,92 @@
+(footprint "EMG_C9"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "C9"
+		(at -1.27273 -2.36364 0)
+		(layer "F.SilkS")
+		(uuid "de6d6326-c6ef-4053-ba31-06008a90de44")
+		(effects
+			(font
+				(size 0.82 0.82)
+				(thickness 0.14)
+			)
+		)
+	)
+	(property "Value" "Sin_confirmar"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "851f7bc9-7481-4195-ab0e-da16de0e0068")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c112a0d-cc19-417c-bf03-828da975b193")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a33ddd7d-2da9-4082-a8ca-5574ced2fc44")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.27273 -1.45455)
+		(end 2.27273 8.95455)
+		(stroke
+			(width 0.17)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "368fd11b-7934-4b4e-b31d-ba8186d5d32b")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e95c4d56-186f-440e-8f67-7db041b1e793")
+	)
+	(pad "2" thru_hole circle
+		(at 0 7.5)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9009901a-aab6-4280-8a9b-1d0abc0ddc9a")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

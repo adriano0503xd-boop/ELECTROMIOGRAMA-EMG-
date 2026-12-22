@@ -1,0 +1,112 @@
+(footprint "EMG_C1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "C1"
+		(at -1.45455 -5.90909 0)
+		(layer "F.SilkS")
+		(uuid "e43c08e9-2c26-450d-87d4-565ad37289b0")
+		(effects
+			(font
+				(size 0.82 0.82)
+				(thickness 0.14)
+			)
+		)
+	)
+	(property "Value" "Sin_confirmar"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02b98c03-da21-49ef-8bfa-bc1fadef3361")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86255c60-1c51-4ace-aa20-2d203af45502")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d5c900be-4425-4199-9f28-c4ed26544c36")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.54545 -1.54545)
+		(end 0.54545 -1.54545)
+		(stroke
+			(width 0.17)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d8115f74-9578-4b4d-9dc4-491d2fe22363")
+	)
+	(fp_line
+		(start 0 -2.09091)
+		(end 0 -1)
+		(stroke
+			(width 0.17)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "26a6241a-b265-4bfe-9f51-36b232439724")
+	)
+	(fp_circle
+		(center 2.54545 0)
+		(end 7.54545 0)
+		(stroke
+			(width 0.17)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "de8185f1-e812-42ba-a619-1c3c7eea8100")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0aa40647-756e-4544-aa78-e0ef9172dd64")
+	)
+	(pad "2" thru_hole circle
+		(at 5.09091 0)
+		(size 1.65 1.65)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "851d4690-7610-428b-957f-b981b5c98c0d")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
