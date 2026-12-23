@@ -6,6 +6,13 @@
 Ingeniería Electrónica y Telecomunicaciones  
 Procesamiento Digital de Señales I — EE3407
 
+## Integrantes
+
+- Canales More, Allison Fabiana
+- Nizama Lopez, Leonardo Lennin
+- Rodriguez Tineo, Alexi Yampier
+- Salazar Sandoval, Franco Adriano
+
 ## Descripción del proyecto
 
 El presente proyecto consiste en el diseño e implementación de un sistema de adquisición y procesamiento de señales electromiográficas (EMG), orientado al estudio de la actividad eléctrica muscular.
@@ -89,13 +96,6 @@ En la adquisición con electrodos se identificó una frecuencia dominante de 117
 - MATLAB
 - LabVIEW
 - Lenguaje C
-
-## Integrantes
-
-- Canales More, Allison Fabiana
-- Nizama Lopez, Leonardo Lennin
-- Rodriguez Tineo, Alexi Yampier
-- Salazar Sandoval, Franco Adriano
 
 ## Docente
 
