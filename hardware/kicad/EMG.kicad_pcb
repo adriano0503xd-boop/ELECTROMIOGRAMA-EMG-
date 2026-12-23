@@ -112,7 +112,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "Replica:EMG_C4"
+	(footprint "Huellas_EMG:EMG_C4"
 		(layer "F.Cu")
 		(uuid "02276073-b649-45a0-8b6d-08fd8ea013e0")
 		(at 136.72727 95.90909)
@@ -205,7 +205,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C10"
+	(footprint "Huellas_EMG:EMG_C10"
 		(layer "F.Cu")
 		(uuid "0bd5b8cb-6625-4753-8905-194642572265")
 		(at 101.63636 113.90909)
@@ -298,7 +298,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_J3"
+	(footprint "Huellas_EMG:EMG_J3"
 		(layer "F.Cu")
 		(uuid "101e3344-ca5c-43b5-8b74-c6dabf15a5ee")
 		(at 134.63636 73)
@@ -438,7 +438,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV8"
+	(footprint "Huellas_EMG:EMG_RV8"
 		(layer "F.Cu")
 		(uuid "11589705-627c-400e-845a-a2fe144f9943")
 		(at 184.27273 132)
@@ -540,7 +540,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV2"
+	(footprint "Huellas_EMG:EMG_RV2"
 		(layer "F.Cu")
 		(uuid "11e34102-48ad-4755-b86e-7fe05178b09a")
 		(at 173.72727 82.18182)
@@ -642,7 +642,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C2"
+	(footprint "Huellas_EMG:EMG_C2"
 		(layer "F.Cu")
 		(uuid "1afdefc2-f06c-40e6-813d-baf78be6b8ff")
 		(at 117.09091 97.72727)
@@ -755,7 +755,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R9"
+	(footprint "Huellas_EMG:EMG_R9"
 		(layer "F.Cu")
 		(uuid "23e87a26-22c3-421f-8307-7b31d79321f6")
 		(at 193.72727 109)
@@ -848,7 +848,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV4"
+	(footprint "Huellas_EMG:EMG_RV4"
 		(layer "F.Cu")
 		(uuid "28365eca-0f2a-4f90-a5c0-f8bae33827da")
 		(at 144.90909 116.72727)
@@ -950,7 +950,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV6"
+	(footprint "Huellas_EMG:EMG_RV6"
 		(layer "F.Cu")
 		(uuid "4e3e30d4-76dd-4dd2-9355-1c6d964b1d10")
 		(at 161.27273 129.45455)
@@ -1052,7 +1052,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C8"
+	(footprint "Huellas_EMG:EMG_C8"
 		(layer "F.Cu")
 		(uuid "50ec7167-413e-4b94-b4cf-0c3abde187f4")
 		(at 184.27273 97.27273)
@@ -1145,7 +1145,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R7"
+	(footprint "Huellas_EMG:EMG_R7"
 		(layer "F.Cu")
 		(uuid "52854366-5626-41ae-86e3-809a458f45b4")
 		(at 193.72727 96.81818)
@@ -1238,7 +1238,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_D1"
+	(footprint "Huellas_EMG:EMG_D1"
 		(layer "F.Cu")
 		(uuid "54a8ffcf-ac3a-45c8-9189-5ceaab9dba62")
 		(at 98.90909 120.81818)
@@ -1341,7 +1341,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_U1"
+	(footprint "Huellas_EMG:EMG_U1"
 		(layer "F.Cu")
 		(uuid "54e6b271-df02-4aba-bd53-319d7cdcc274")
 		(at 96.36364 106.72727)
@@ -1508,7 +1508,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C1"
+	(footprint "Huellas_EMG:EMG_C1"
 		(layer "F.Cu")
 		(uuid "639b7698-895d-49e8-849e-4318229e8416")
 		(at 79.18182 83.54545)
@@ -1621,7 +1621,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R2"
+	(footprint "Huellas_EMG:EMG_R2"
 		(layer "F.Cu")
 		(uuid "69182cee-06cd-4d34-831a-6a297ddccfcb")
 		(at 150.27273 73.09091)
@@ -1714,7 +1714,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV3"
+	(footprint "Huellas_EMG:EMG_RV3"
 		(layer "F.Cu")
 		(uuid "69478cb5-4286-4950-85e6-74cf83a00a39")
 		(at 136.72727 116.72727)
@@ -1816,7 +1816,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R5"
+	(footprint "Huellas_EMG:EMG_R5"
 		(layer "F.Cu")
 		(uuid "6edf2ffa-6b0b-4f81-9c6d-2337a474df09")
 		(at 151.27273 114)
@@ -1909,7 +1909,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C3"
+	(footprint "Huellas_EMG:EMG_C3"
 		(layer "F.Cu")
 		(uuid "6f4f5757-6a44-46f9-b0c7-8b596564dce0")
 		(at 119.90909 114.63636)
@@ -2022,7 +2022,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV1"
+	(footprint "Huellas_EMG:EMG_RV1"
 		(layer "F.Cu")
 		(uuid "73c5e897-40d5-4741-8f7a-363749f55fcc")
 		(at 121.45455 83.63636)
@@ -2124,7 +2124,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV7"
+	(footprint "Huellas_EMG:EMG_RV7"
 		(layer "F.Cu")
 		(uuid "73edca4e-3bb6-4323-bf0e-c6ae18c53068")
 		(at 184.27273 118.18182)
@@ -2226,7 +2226,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C7"
+	(footprint "Huellas_EMG:EMG_C7"
 		(layer "F.Cu")
 		(uuid "8c211a21-5fb5-434a-bae8-20ac5cfd1157")
 		(at 144.81818 123)
@@ -2319,7 +2319,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R3"
+	(footprint "Huellas_EMG:EMG_R3"
 		(layer "F.Cu")
 		(uuid "8ceeb9a1-823a-483b-bfef-7de45c3f61e2")
 		(at 184.27273 72.63636)
@@ -2412,7 +2412,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C6"
+	(footprint "Huellas_EMG:EMG_C6"
 		(layer "F.Cu")
 		(uuid "93f11759-3230-41e6-9451-6977f726b443")
 		(at 137 123)
@@ -2505,7 +2505,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R8"
+	(footprint "Huellas_EMG:EMG_R8"
 		(layer "F.Cu")
 		(uuid "946ff236-c4db-4cc1-b577-b3a0296965cd")
 		(at 193.72727 103)
@@ -2598,7 +2598,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C5"
+	(footprint "Huellas_EMG:EMG_C5"
 		(layer "F.Cu")
 		(uuid "9abcb880-aeb8-4811-ab31-853364d2921b")
 		(at 145.18182 95.90909)
@@ -2691,7 +2691,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R4"
+	(footprint "Huellas_EMG:EMG_R4"
 		(layer "F.Cu")
 		(uuid "b7b63243-2e0c-49e7-bb5d-b5c65f3e51f8")
 		(at 173.81818 94.27273)
@@ -2784,7 +2784,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_U3"
+	(footprint "Huellas_EMG:EMG_U3"
 		(layer "F.Cu")
 		(uuid "cee147c7-2603-4f05-bdf9-e6374316083d")
 		(at 154.27273 98)
@@ -2951,7 +2951,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R1"
+	(footprint "Huellas_EMG:EMG_R1"
 		(layer "F.Cu")
 		(uuid "d07c33ff-f76f-4251-b6f4-cafac2bd8332")
 		(at 92.63636 83.63636)
@@ -3044,7 +3044,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_RV5"
+	(footprint "Huellas_EMG:EMG_RV5"
 		(layer "F.Cu")
 		(uuid "dfa527fb-8dd3-4a3f-a24e-bb54202eb7d0")
 		(at 161.27273 122.27273)
@@ -3146,7 +3146,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_J2"
+	(footprint "Huellas_EMG:EMG_J2"
 		(layer "F.Cu")
 		(uuid "e0b2309c-20ff-4cb3-8449-20f9f4ad6f4a")
 		(at 204.18182 76.54545)
@@ -3239,7 +3239,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_U4"
+	(footprint "Huellas_EMG:EMG_U4"
 		(layer "F.Cu")
 		(uuid "e60d853b-92df-4b56-86c9-7fab48b5ae1c")
 		(at 197.18182 121.54545)
@@ -3406,7 +3406,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_C9"
+	(footprint "Huellas_EMG:EMG_C9"
 		(layer "F.Cu")
 		(uuid "ee0b249d-e6c8-4af0-a5b3-f506d7d03347")
 		(at 173.72727 120.54545)
@@ -3499,7 +3499,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_J1"
+	(footprint "Huellas_EMG:EMG_J1"
 		(layer "F.Cu")
 		(uuid "f0149939-579f-44f7-a821-562c2c8df8c9")
 		(at 81.63636 104.27273)
@@ -3592,7 +3592,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_R6"
+	(footprint "Huellas_EMG:EMG_R6"
 		(layer "F.Cu")
 		(uuid "fc8f45c0-9358-4279-b9a2-b2b5d76da018")
 		(at 193.72727 90.45455)
@@ -3685,7 +3685,7 @@
 			)
 		)
 	)
-	(footprint "Replica:EMG_U2"
+	(footprint "Huellas_EMG:EMG_U2"
 		(layer "F.Cu")
 		(uuid "fcef67d3-abd2-48d2-87dc-18a01da05f1a")
 		(at 154.09091 89.90909)

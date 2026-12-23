@@ -1,4 +1,4 @@
 (fp_lib_table
  (version 7)
- (lib (name "Replica")(type "KiCad")(uri "${KIPRJMOD}/Replica.pretty")(options "")(descr "EMG"))
+ (lib (name "Huellas_EMG")(type "KiCad")(uri "${KIPRJMOD}/Huellas_EMG.pretty")(options "")(descr "EMG"))
 )

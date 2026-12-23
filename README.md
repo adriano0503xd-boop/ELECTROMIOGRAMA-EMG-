@@ -122,7 +122,7 @@ El sistema adquiere electromiografía de superficie de un canal y permite estudi
 | Archivo | Contenido |
 |---|---|
 | [EMG.kicad_pro](hardware/kicad/EMG.kicad_pro) y [EMG.kicad_pcb](hardware/kicad/EMG.kicad_pcb) | Proyecto y trazado editable de la PCB |
-| [Biblioteca de huellas](hardware/kicad/Replica.pretty/) y [modelo del jack](hardware/kicad/Jack.wrl) | Dependencias locales del proyecto KiCad |
+| [Biblioteca de huellas](hardware/kicad/Huellas_EMG.pretty/) y [modelo del jack](hardware/kicad/Jack.wrl) | Dependencias locales del proyecto KiCad |
 | [Vista 3D](hardware/kicad/Vista_3D.png) y [diseño de pistas](hardware/kicad/pistas.png) | Vistas para identificar el montaje y el cobre |
 | [PDS1.pdsprj](hardware/proteus/PDS1.pdsprj) | Esquema del acondicionamiento analógico en Proteus |
 | [FUENTE DUAL.pdsprj](hardware/proteus/FUENTE%20DUAL.pdsprj) | Esquema de la fuente simétrica en Proteus |
